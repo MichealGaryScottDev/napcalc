@@ -1,0 +1,30 @@
+{
+  "slug": "napcalc",
+  "title": "NapCalc",
+  "tagline": "Time your nap to wake up refreshed, not groggy.",
+  "description": "Enter your bedtime or wake-up target and get sleep-cycle-aligned nap and alarm suggestions based on 90-minute cycles.",
+  "niche": "New parents, shift workers, students",
+  "pages": [
+    "/"
+  ],
+  "visualDirection": "Clean tool-first layout with a centered calculator card on a deep indigo-to-slate background. Moon and sleep iconography in muted lavender, Inter typography, generous whitespace, and a gentle nighttime aesthetic that feels calm and focused—not decorative.",
+  "colorPalette": {
+    "bg": "#0f172a",
+    "fg": "#f1f5f9",
+    "accent": "#818cf8",
+    "muted": "#475569"
+  },
+  "fontPairing": {
+    "display": "Inter",
+    "body": "Inter"
+  },
+  "features": [
+    "Cycle-based calculator",
+    "Countdown timer",
+    "Optional chime alarm",
+    "Caffeine-nap mode"
+  ],
+  "scopeNotes": "Pure client-side math and browser timer/notification.",
+  "usesAi": false,
+  "catalogId": 11
+}

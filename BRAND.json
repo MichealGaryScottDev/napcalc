@@ -1,0 +1,16 @@
+{
+  "title": "NapCalc",
+  "tagline": "Wake refreshed, not groggy",
+  "description": "Calculate the perfect nap duration based on 90-minute sleep cycles. Enter your bedtime or wake-up time to get cycle-aligned suggestions that help you wake up energized instead of drowsy.",
+  "logoMarkDescription": "A minimalist clock face showing late-night time with sparkles suggesting optimal wake moments and subtle sleep-cycle arcs.",
+  "palette": {
+    "bg": "#0f172a",
+    "fg": "#f1f5f9",
+    "accent": "#818cf8",
+    "muted": "#475569"
+  },
+  "fonts": {
+    "display": "Inter",
+    "body": "Inter"
+  }
+}
